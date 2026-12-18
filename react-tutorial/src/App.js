@@ -1,5 +1,6 @@
 import logo from './logo.svg';
 import './App.css';
+import Welcome from './components/welcome';
 
 function App() {
   return (
@@ -15,9 +16,10 @@ function App() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          Learn React
         </a>
       </header>
+      <Welcome name="Vamsi" employeeId="13260025" designation="Associate Manager"/>
+      <Welcome name="Aparna" employeeId="13260026" designation="Technical Lead"/>
     </div>
   );
 }
